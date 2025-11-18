@@ -1,0 +1,6 @@
+data
+models_massbank/
+logs_massbank/
+__pycache__/
+data_preprocess_MassBank/*.parquet
+data_preprocess_MoNA/*.parquet
